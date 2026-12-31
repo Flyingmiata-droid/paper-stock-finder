@@ -21,6 +21,9 @@ const OUR_AGENTS = [
 ];
 const USED_UP = "Today's free chat is used up. The search at the top of the page still works. To keep chatting now, add your own key in the AI model settings.";
 
+/** The first model gets this long, then the second one is asked too and the first answer wins. */
+const PATIENCE_MS = 9000;
+
 /** Calls per visitor in this running copy. It is a brake, not a lock. */
 const seen = new Map();
 
@@ -161,22 +164,38 @@ async function chat(request, env) {
   if (Array.isArray(body.tools) && body.tools.length) {
     input.tools = body.tools;
   }
-  for (const model of MODELS) {
+  let usedUp = false;
+  const run = async (model) => {
     try {
       const answer = readResult(await env.AI.run(model, input));
       if (!answer.toolCalls.length) {
         answer.content = keepOpening(answer.content, body.messages);
       }
       if (answer.content || answer.toolCalls.length) {
-        return new Response(asStream(answer, model), { headers: headers(request, "text/event-stream") });
+        return { answer, model };
       }
     } catch (error) {
       const message = String(error?.message || error);
       console.error("Workers AI", model, message);
-      if (/neuron|daily|quota|4006|limit/i.test(message)) {
-        return say(request, 429, USED_UP);
-      }
+      usedUp = usedUp || /neuron|daily|quota|4006/i.test(message);
     }
+    return null;
+  };
+  const first = run(MODELS[0]);
+  let timer;
+  let won = await Promise.race([first, new Promise((done) => { timer = setTimeout(() => done("slow"), env.PATIENCE_MS || PATIENCE_MS); })]);
+  clearTimeout(timer);
+  if (won === "slow") {
+    const second = run(MODELS[1]);
+    won = await Promise.race([first, second]) || await first || await second;
+  } else if (!won && !usedUp) {
+    won = await run(MODELS[1]);
+  }
+  if (won) {
+    return new Response(asStream(won.answer, won.model), { headers: headers(request, "text/event-stream") });
+  }
+  if (usedUp) {
+    return say(request, 429, USED_UP);
   }
   return say(request, 502, "The free chat did not answer. Try again in a minute, or use the search at the top of the page.");
 }

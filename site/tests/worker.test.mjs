@@ -70,3 +70,11 @@ test("the search's first line is put back when the model drops it", async () => 
   assert.equal((await text(`${line} It started in 1851.`)).split("Possible match").length, 2);
   assert.ok(!(await (await ask(ok, { AI: { run: async () => ({ response: "Hello." }) } }, { ip: "3.3.3.4" })).text()).includes("Possible"));
 });
+
+test("a slow first model does not hold up the answer", async () => {
+  let calls = 0;
+  const env = { PATIENCE_MS: 20, AI: { run: async () => { calls += 1; if (calls === 1) await new Promise((done) => setTimeout(done, 400)); return { response: calls === 1 ? "slow" : "quick" }; } } };
+  const started = Date.now();
+  assert.match(await (await ask(ok, env, { ip: "4.4.4.4" })).text(), /quick/);
+  assert.ok(Date.now() - started < 300);
+});
