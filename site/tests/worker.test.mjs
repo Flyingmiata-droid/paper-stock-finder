@@ -78,3 +78,32 @@ test("a slow first model does not hold up the answer", async () => {
   assert.match(await (await ask(ok, env, { ip: "4.4.4.4" })).text(), /quick/);
   assert.ok(Date.now() - started < 300);
 });
+
+const clerk = "You look up companies for the Paper Stock Finder assistant. More.";
+const found = { status: "found", opening: "Found. One company in the records fits Acme.", story: ["Acme\n1950: Acme started [Wikidata](https://www.wikidata.org/wiki/Q1)"], caution: "Ask the transfer agent.", next: "Find the agent. [SEC](https://www.investor.gov/)" };
+const lookedUp = (system, content, asked = "Acme, Ohio, 1950") => ({ messages: [{ role: "system", content: system }, { role: "user", content: asked }, { role: "assistant", content: "" }, { role: "tool", tool_call_id: "a", content }] });
+
+test("the clerk's copy is made by code, with no model", async () => {
+  const env = { AI: { run: async () => assert.fail("the model must not run") } };
+  const text = await (await ask(lookedUp(clerk, JSON.stringify({ status: "succeeded", result: found })), env, { ip: "5.5.5.1" })).text();
+  assert.match(text, /Found\. One company in the records fits Acme\./);
+  assert.match(text, /wikidata\.org\/wiki\/Q1/);
+  const refused = await (await ask(lookedUp(clerk, JSON.stringify({ status: "succeeded", result: { ok: false, reason: "Pick a US state." } })), env, { ip: "5.5.5.1" })).text();
+  assert.match(refused, /Pick a US state\./);
+});
+
+test("a slow or broken model falls back to the search's own words", async () => {
+  const content = JSON.stringify({ cruse: 1, text: "Possible match, not a sure one. One record uses the name Acme.\n\nAcme" });
+  for (const run of [() => new Promise((done) => setTimeout(() => done({ response: "late" }), 300)), async () => { throw new Error("boom"); }]) {
+    const text = await (await ask(lookedUp(system, content, "What is my Acme stock worth?"), { PATIENCE_MS: 20, AI: { run } }, { ip: "5.5.5.2" })).text();
+    assert.match(text, /can't tell what a certificate is worth/);
+    assert.match(text, /Possible match, not a sure one\./);
+  }
+});
+
+test("no question waits longer than two turns of patience", async () => {
+  const started = Date.now();
+  const text = await (await ask(ok, { PATIENCE_MS: 30, AI: { run: () => new Promise((done) => setTimeout(() => done({ response: "late" }), 500)) } }, { ip: "5.5.5.3" })).text();
+  assert.match(text, /free AI is busy/);
+  assert.ok(Date.now() - started < 300);
+});
