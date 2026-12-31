@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "paper_stock_finder",
+      "front_man": "paper_stock_guide",
+      "aliases": [
+        "paper_stock_finder",
+        "paper_stock_guide"
+      ],
+      "url": "paper_stock_finder"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

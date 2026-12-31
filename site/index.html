@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paper Stock Finder: trace an old stock certificate</title>
+<!-- address -->
+<link rel="canonical" href="https://paper-stock-finder.pages.dev/">
+<meta property="og:url" content="https://paper-stock-finder.pages.dev/">
+<meta property="og:image" content="https://paper-stock-finder.pages.dev/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /address -->
+<meta name="description" content="Type the company, state and year from an old stock certificate. See new names, mergers and closings in order, each with a link to the public record. Free, no sign up.">
+<meta property="og:title" content="Paper Stock Finder">
+<meta property="og:description" content="What happened to the company on that old stock certificate? Names, mergers and closings, in order, with sources.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#14213d">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="agent-manifest" href="agent-manifest.json">
+<link rel="preload" href="fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="js/app.js"></script>
+<script type="module" src="site.js"></script>
+</head>
+<body>
+<a class="skip" href="#finder">Skip to the search</a>
+<header class="top">
+  <a class="mark" href="./">Paper Stock Finder</a>
+  <nav aria-label="Page">
+    <a href="#limits">What it can't tell you</a>
+    <a href="#assistant">Ask the assistant</a>
+  </nav>
+</header>
+<main>
+  <section class="hero" id="finder" aria-labelledby="title">
+    <h1 id="title">Type the name on an old stock certificate. See what became of the company.</h1>
+    <p class="scope">New names, mergers, bankruptcies and closings, oldest first, each with a link to the public record. US companies. Free, no sign up.</p>
+    <form id="search" class="certificate" novalidate>
+      <p class="blank-line">
+        <label for="name">This paper was issued by</label>
+        <input id="name" name="name" type="text" autocomplete="off" autocapitalize="words" spellcheck="false" maxlength="120" placeholder="Company name, as printed" required aria-describedby="error">
+      </p>
+      <div class="pair">
+        <p class="blank-line">
+          <label for="state">a company of the state of</label>
+          <select id="state" name="state"><option value="">I can't tell</option></select>
+        </p>
+        <p class="blank-line">
+          <label for="year">in the year</label>
+          <input id="year" name="year" type="text" inputmode="numeric" autocomplete="off" maxlength="4" placeholder="If printed">
+        </p>
+      </div>
+      <p id="error" class="error" role="alert"></p>
+      <button type="submit">Trace the company</button>
+    </form>
+    <div class="tries">
+      <span id="tries-label">No certificate at hand? Try</span>
+      <button type="button" data-name="Studebaker Corporation" data-year="1948">Studebaker, 1948</button>
+      <button type="button" data-name="General Automation Inc" data-state="DE" data-year="1997">General Automation, 1997</button>
+      <button type="button" data-name="Radio Corporation of America" data-year="1935">Radio Corporation of America, 1935</button>
+    </div>
+  </section>
+
+  <section id="result" class="result" aria-live="polite" aria-label="Search result" tabindex="-1" hidden></section>
+
+  <section id="limits" class="limits" aria-labelledby="limits-title">
+    <h2 id="limits-title">What it can't tell you</h2>
+    <div class="limit-text">
+      <p><strong>What the paper is worth.</strong> It never gives a value, and nothing here is advice to buy, sell or hold. Only the transfer agent or the company can say if the shares still count.</p>
+      <p><strong>Who owns it.</strong> It looks up companies, never people. Don't type a certificate number, a Social Security number or anyone's name. There is no place for them.</p>
+      <p><strong>Everything before computers.</strong> SEC files online start in the 1990s. For older companies it uses Wikidata and Wikipedia, which cover the well-known ones and can be wrong. Small mines, oil and land companies are often missing. "Not found" does not mean worthless.</p>
+      <p id="coverage"></p>
+    </div>
+  </section>
+
+  <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+    <h2 id="assistant-heading">Ask the assistant</h2>
+    <p>The search above works without it. The assistant uses the same records and can explain a result in plain words or help with a name you can't fully read.</p>
+    <p class="assistant-note">Free to use, up to a daily limit. No sign up and no key. Your messages and what it looks up go to an open AI model run by Cloudflare, the company that hosts this site. If you add your own AI key below, they go to the provider you pick instead. Leave out names of people and certificate numbers. For a company still going today it can ask a partner site, <a href="https://foxapis.com/agentic/">Counterparty Check</a>, but only after you say yes on a card.</p>
+    <p id="assistant-status" role="status">Connecting the assistant. If this message stays, it could not load. The search still works.</p>
+    <div id="agent-app">
+      <div data-ns-slot="header"></div>
+      <div class="assistant-panels">
+        <div data-ns-slot="chat"></div>
+        <div data-ns-slot="agents"></div>
+      </div>
+      <div data-ns-slot="settings"></div>
+    </div>
+  </section>
+</main>
+<footer>
+  <p>Your search runs in your browser. The page downloads small files picked by the first letters of the name. The full name you type is not sent to us. If you use the assistant, your words go to the AI model that answers.</p>
+  <p>Records: <a href="https://www.sec.gov/search-filings/edgar-application-programming-interfaces">SEC EDGAR</a> (public), <a href="https://www.wikidata.org/wiki/Wikidata:Licensing">Wikidata</a> (CC0) and company facts from Wikipedia through <a href="https://www.dbpedia.org/">DBpedia</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>). Copied <span id="made">in December 2026</span>. This site is not part of the SEC or any government office.</p>
+  <p><a href="privacy.html">Privacy</a>, <a href="terms.html">Terms</a></p>
+</footer>
+</body>
+</html>

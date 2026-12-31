@@ -1,0 +1,177 @@
+[
+ {
+  "name": "Dun & Bradstreet Corporation",
+  "state": "DE",
+  "year": "1990",
+  "truth": "The old company spun off a new Dun & Bradstreet in 1998 and renamed itself R.H. Donnelley",
+  "link": "https://www.sec.gov/Archives/edgar/data/0001059556/000095012398003870/0000950123-98-003870.txt/seq-8"
+ },
+ {
+  "name": "ITT Corporation",
+  "state": "DE",
+  "year": "1994",
+  "truth": "Old ITT renamed ITT Industries 1995 (later ITT Inc); a new spun-off ITT Corp (hotels) bought by Starwood 1998",
+  "link": "https://www.sec.gov/Archives/edgar/data/216228/0000950123-95-003166.txt"
+ },
+ {
+  "name": "Monsanto Company",
+  "state": "DE",
+  "year": "1985",
+  "truth": "Old Monsanto renamed Pharmacia 2000 (Pfizer 2003); new Monsanto is a spin-off",
+  "link": "https://en.wikipedia.org/wiki/Timeline_of_Monsanto"
+ },
+ {
+  "name": "Abercrombie & Fitch Co",
+  "state": "NY",
+  "year": "1970",
+  "truth": "Old company went bankrupt 1976; Oshman's bought the name; today's A&F is unrelated as shares",
+  "link": "https://en.wikipedia.org/wiki/History_of_Abercrombie_%26_Fitch"
+ },
+ {
+  "name": "Viacom Inc",
+  "state": "DE",
+  "year": "2003",
+  "truth": "Old Viacom renamed CBS Corp at end of 2005; new Viacom spun off",
+  "link": "https://en.wikipedia.org/wiki/Split_of_CBS_Corporation_and_Viacom"
+ },
+ {
+  "name": "AT&T Corp",
+  "state": "NY",
+  "year": "1995",
+  "truth": "Bought by SBC 2005; SBC renamed AT&T Inc",
+  "link": "https://about.att.com/innovation/ip/brands/history"
+ },
+ {
+  "name": "Marathon Oil Company",
+  "state": "OH",
+  "year": "1975",
+  "truth": "Acquired by US Steel 1982; today's Marathon Oil Corp was USX renamed",
+  "link": "https://en.wikipedia.org/wiki/Marathon_Oil"
+ },
+ {
+  "name": "Chase Manhattan Corporation",
+  "state": "DE",
+  "year": "1990",
+  "truth": "Merged into Chemical Banking 1996, which took the Chase name; now JPMorgan Chase",
+  "link": "https://en.wikipedia.org/wiki/Chemical_Bank"
+ },
+ {
+  "name": "BankAmerica Corporation",
+  "state": "DE",
+  "year": "1995",
+  "truth": "Merged with NationsBank 1998; survivor (NationsBank entity) is Bank of America Corp",
+  "link": "https://en.wikipedia.org/wiki/NationsBank"
+ },
+ {
+  "name": "The Western Union Telegraph Company",
+  "state": "NY",
+  "year": "1950",
+  "truth": "Became subsidiary of Western Union Corp, renamed New Valley 1991; not today's Western Union (2006)",
+  "link": "https://en.wikipedia.org/wiki/New_Valley_LLC"
+ },
+ {
+  "name": "Western Union Corporation",
+  "state": "DE",
+  "year": "1985",
+  "truth": "Renamed New Valley 1991; bankrupt; later merged into Vector Group",
+  "link": "https://en.wikipedia.org/wiki/New_Valley_LLC"
+ },
+ {
+  "name": "Polaroid Corporation",
+  "state": "DE",
+  "year": "1995",
+  "truth": "Bankrupt 2001, renamed Primary PDC; later Polaroid companies are new buyers of the name",
+  "link": "https://en.wikipedia.org/wiki/Polaroid_Corporation"
+ },
+ {
+  "name": "National Cash Register Company",
+  "state": "MD",
+  "year": "1970",
+  "truth": "Renamed NCR; acquired by AT&T 1991 (holders got AT&T stock); NCR spun off 1997",
+  "link": "https://www.fundinguniverse.com/company-histories/ncr-corporation-history/"
+ },
+ {
+  "name": "Erie Railroad Company",
+  "state": "NY",
+  "year": "1928",
+  "truth": "Merged 1960 into Erie Lackawanna; to Conrail 1976",
+  "link": "https://en.wikipedia.org/wiki/Erie_Railroad"
+ },
+ {
+  "name": "Reading Company",
+  "state": "PA",
+  "year": "1965",
+  "truth": "Railroad to Conrail 1976; company became Reading Entertainment",
+  "link": "https://en.wikipedia.org/wiki/Reading_Company"
+ },
+ {
+  "name": "Pennsylvania Railroad Company",
+  "state": "PA",
+  "year": "1950",
+  "truth": "Merged 1968 into Penn Central",
+  "link": "https://en.wikipedia.org/wiki/Pennsylvania_Railroad"
+ },
+ {
+  "name": "Pan American World Airways",
+  "state": "NY",
+  "year": "1975",
+  "truth": "Parent Pan Am Corp bankrupt 1991; later Pan Am airlines only bought the name",
+  "link": "https://en.wikipedia.org/wiki/Pan_Am_II"
+ },
+ {
+  "name": "Indian Motocycle Company",
+  "state": "MA",
+  "year": "1928",
+  "truth": "Production ended 1953; later Indian companies unrelated",
+  "link": "https://en.wikipedia.org/wiki/Indian_Motorcycle"
+ },
+ {
+  "name": "F. W. Woolworth Co",
+  "state": "NY",
+  "year": "1970",
+  "truth": "Renamed Woolworth Corp, Venator 1998, Foot Locker 2001; Foot Locker bought by Dick's 2025",
+  "link": "https://en.wikipedia.org/wiki/F._W._Woolworth_Company"
+ },
+ {
+  "name": "Packard Motor Car Company",
+  "state": "MI",
+  "year": "1946",
+  "truth": "Merged with Studebaker 1954 (Studebaker-Packard)",
+  "link": "https://en.wikipedia.org/wiki/Packard"
+ },
+ {
+  "name": "Hudson Motor Car Company",
+  "state": "MI",
+  "year": "1928",
+  "truth": "Merged with Nash 1954 into American Motors; Chrysler bought 1987",
+  "link": "https://en.wikipedia.org/wiki/Hudson_Motor_Car_Company"
+ },
+ {
+  "name": "American Bell Telephone Company",
+  "state": "MA",
+  "year": "1895",
+  "truth": "Assets to AT&T 1899",
+  "link": "https://en.wikipedia.org/wiki/Bell_Telephone_Company"
+ },
+ {
+  "name": "Gulf Oil Corporation",
+  "state": "PA",
+  "year": "1975",
+  "truth": "Acquired by Chevron 1984; later Gulf brand owners unrelated",
+  "link": "https://en.wikipedia.org/wiki/Gulf_Oil"
+ },
+ {
+  "name": "Montgomery Ward & Co",
+  "state": "IL",
+  "year": "1960",
+  "truth": "Became Marcor 1968, Mobil bought 1974-76; today's Montgomery Ward is a new online owner of the name",
+  "link": "https://en.wikipedia.org/wiki/Montgomery_Ward"
+ },
+ {
+  "name": "Amoskeag Manufacturing Company",
+  "state": "NH",
+  "year": "1925",
+  "truth": "Mills closed 1935-36, company reorganized/liquidated; later Amoskeag Company holding",
+  "link": "https://en.wikipedia.org/wiki/Amoskeag_Manufacturing_Company"
+ }
+]

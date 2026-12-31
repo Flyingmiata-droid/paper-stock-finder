@@ -1,0 +1,770 @@
+[
+ {
+  "id": "M01",
+  "name": "Digital Equipment Corporation",
+  "state": null,
+  "year": 1992,
+  "kind": "modern",
+  "expected": [
+   {
+    "type": "merged_into",
+    "to": "Compaq",
+    "year": 1998
+   }
+  ],
+  "acceptable_successor_names": [
+   "Compaq",
+   "Hewlett-Packard",
+   "HP"
+  ],
+  "wrong_companies": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Digital_Equipment_Corporation"
+  ],
+  "confidence": "OPENED"
+ },
+ {
+  "id": "M02",
+  "name": "Netscape Communications Corporation",
+  "state": null,
+  "year": 1996,
+  "kind": "modern",
+  "expected": [
+   {
+    "type": "merged_into",
+    "to": "America Online (AOL)",
+    "year": 1999
+   }
+  ],
+  "acceptable_successor_names": [
+   "AOL",
+   "America Online"
+  ],
+  "wrong_companies": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Netscape"
+  ],
+  "confidence": "OPENED"
+ },
+ {
+  "id": "M03",
+  "name": "WorldCom, Inc.",
+  "state": null,
+  "year": 1999,
+  "kind": "modern",
+  "expected": [
+   {
+    "type": "bankrupt",
+    "year": 2002
+   },
+   {
+    "type": "renamed",
+    "to": "MCI",
+    "year": 2003
+   },
+   {
+    "type": "merged_into",
+    "to": "Verizon Communications",
+    "year": 2006
+   }
+  ],
+  "acceptable_successor_names": [
+   "MCI",
+   "MCI Inc.",
+   "Verizon"
+  ],
+  "wrong_companies": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/MCI_Inc."
+  ],
+  "confidence": "OPENED"
+ },
+ {
+  "id": "M04",
+  "name": "Enron Corp.",
+  "state": null,
+  "year": 1999,
+  "kind": "modern",
+  "expected": [
+   {
+    "type": "bankrupt",
+    "year": 2001
+   },
+   {
+    "type": "renamed",
+    "to": "Enron Creditors Recovery Corporation",
+    "year": null
+   }
+  ],
+  "acceptable_successor_names": [
+   "Enron Creditors Recovery Corporation"
+  ],
+  "wrong_companies": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Enron"
+  ],
+  "confidence": "OPENED"
+ },
+ {
+  "id": "M05",
+  "name": "Lehman Brothers Holdings Inc.",
+  "state": null,
+  "year": 2007,
+  "kind": "modern",
+  "expected": [
+   {
+    "type": "bankrupt",
+    "year": 2008
+   }
+  ],
+  "acceptable_successor_names": [],
+  "wrong_companies": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lehman_Brothers"
+  ],
+  "confidence": "OPENED"
+ },
+ {
+  "id": "M06",
+  "name": "Egghead Software",
+  "state": null,
+  "year": 1995,
+  "kind": "modern",
+  "expected": [
+   {
+    "type": "merged_into",
+    "to": "combined with Onsale.com under the Egghead.com name",
+    "year": 1999
+   },
+   {
+    "type": "bankrupt",
+    "year": 2001
+   }
+  ],
+  "acceptable_successor_names": [
+   "Egghead.com",
+   "Onsale"
+  ],
+  "wrong_companies": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Egghead_Software"
+  ],
+  "confidence": "OPENED",
+  "note": "Amazon bought only the domain name (Dec 2001); Amazon is not a successor company."
+ },
+ {
+  "id": "M07",
+  "name": "Iomega Corporation",
+  "state": null,
+  "year": 1998,
+  "kind": "modern",
+  "expected": [
+   {
+    "type": "merged_into",
+    "to": "EMC Corporation",
+    "year": 2008
+   },
+   {
+    "type": "renamed",
+    "to": "LenovoEMC Limited",
+    "year": 2013
+   }
+  ],
+  "acceptable_successor_names": [
+   "EMC",
+   "LenovoEMC"
+  ],
+  "wrong_companies": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Iomega"
+  ],
+  "confidence": "OPENED"
+ },
+ {
+  "id": "M08",
+  "name": "Boston Chicken, Inc.",
+  "state": null,
+  "year": 1996,
+  "kind": "modern",
+  "expected": [
+   {
+    "type": "bankrupt",
+    "year": 1998
+   },
+   {
+    "type": "merged_into",
+    "to": "McDonald's (acquired)",
+    "year": 2000
+   }
+  ],
+  "acceptable_successor_names": [
+   "McDonald's",
+   "Boston Market"
+  ],
+  "wrong_companies": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Boston_Market"
+  ],
+  "confidence": "OPENED"
+ },
+ {
+  "id": "M09",
+  "name": "Shiva Corporation",
+  "state": null,
+  "year": 1996,
+  "kind": "modern",
+  "expected": [
+   {
+    "type": "merged_into",
+    "to": "Intel",
+    "year": 1998
+   }
+  ],
+  "acceptable_successor_names": [
+   "Intel"
+  ],
+  "wrong_companies": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shiva_Corporation"
+  ],
+  "confidence": "OPENED"
+ },
+ {
+  "id": "M10",
+  "name": "Wang Laboratories, Inc.",
+  "state": null,
+  "year": 1989,
+  "kind": "modern",
+  "expected": [
+   {
+    "type": "bankrupt",
+    "year": 1992
+   },
+   {
+    "type": "renamed",
+    "to": "Wang Global",
+    "year": null
+   },
+   {
+    "type": "merged_into",
+    "to": "Getronics",
+    "year": 1999
+   }
+  ],
+  "acceptable_successor_names": [
+   "Wang Global",
+   "Getronics",
+   "Getronics North America"
+  ],
+  "wrong_companies": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wang_Laboratories"
+  ],
+  "confidence": "OPENED"
+ },
+ {
+  "id": "M11",
+  "name": "Ben & Jerry's",
+  "state": null,
+  "year": 1990,
+  "kind": "modern",
+  "expected": [
+   {
+    "type": "merged_into",
+    "to": "Unilever",
+    "year": 2000
+   }
+  ],
+  "acceptable_successor_names": [
+   "Unilever"
+  ],
+  "wrong_companies": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ben_%26_Jerry%27s"
+  ],
+  "confidence": "OPENED",
+  "note": "Certificate legal name (e.g. 'Ben & Jerry's Homemade, Inc.') not confirmed."
+ },
+ {
+  "id": "M12",
+  "name": "Cray Research, Inc.",
+  "state": null,
+  "year": 1993,
+  "kind": "modern",
+  "expected": [
+   {
+    "type": "merged_into",
+    "to": "Silicon Graphics",
+    "year": 1996
+   }
+  ],
+  "acceptable_successor_names": [
+   "Silicon Graphics",
+   "SGI"
+  ],
+  "wrong_companies": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cray_Research"
+  ],
+  "confidence": "OPENED",
+  "note": "SGI sold the Cray unit to Tera (renamed Cray Inc.) in 2000; HPE bought Cray Inc. in 2019."
+ },
+ {
+  "id": "M13",
+  "name": "Eastern Air Lines, Inc.",
+  "state": null,
+  "year": 1985,
+  "kind": "modern",
+  "expected": [
+   {
+    "type": "bankrupt",
+    "year": 1989
+   },
+   {
+    "type": "dissolved",
+    "year": 1991,
+    "note": "ceased flying January 1991"
+   }
+  ],
+  "acceptable_successor_names": [],
+  "wrong_companies": [
+   "Eastern Air Lines Group, Inc. (later user of the name)",
+   "Eastern Airlines, LLC (later user of the name)"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eastern_Air_Lines"
+  ],
+  "confidence": "OPENED"
+ },
+ {
+  "id": "M14",
+  "name": "Western Union Corporation",
+  "state": null,
+  "year": 1989,
+  "kind": "modern",
+  "expected": [
+   {
+    "type": "renamed",
+    "to": "New Valley Corporation",
+    "year": 1991
+   },
+   {
+    "type": "bankrupt",
+    "year": 1993,
+    "note": "emerged 1995"
+   }
+  ],
+  "acceptable_successor_names": [
+   "New Valley Corporation",
+   "New Valley"
+  ],
+  "wrong_companies": [
+   "The Western Union Company (Delaware, incorporated 2006, spun off from First Data)"
+  ],
+  "sources": [
+   "https://www.encyclopedia.com/books/politics-and-business-magazines/new-valley-corporation",
+   "https://www.sec.gov/Archives/edgar/data/0001365135/000119312506197324/ds1a.htm"
+  ],
+  "confidence": "OPENED",
+  "note": "Vector Group merger with New Valley appears only in search result links; not required."
+ },
+ {
+  "id": "O01",
+  "name": "The Studebaker Corporation",
+  "state": "NJ",
+  "year": 1920,
+  "kind": "old",
+  "expected": [
+   {
+    "type": "renamed",
+    "to": "Studebaker-Packard Corporation",
+    "year": 1954,
+    "note": "after combining with Packard"
+   },
+   {
+    "type": "merged_into",
+    "to": "Studebaker-Worthington",
+    "year": 1967
+   }
+  ],
+  "acceptable_successor_names": [
+   "Studebaker-Packard",
+   "Studebaker Corporation",
+   "Studebaker-Worthington",
+   "McGraw-Edison"
+  ],
+  "wrong_companies": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Studebaker",
+   "https://en.wikipedia.org/wiki/Packard",
+   "https://en.wikipedia.org/wiki/Studebaker-Worthington"
+  ],
+  "confidence": "OPENED"
+ },
+ {
+  "id": "O02",
+  "name": "Penn Central Company",
+  "state": null,
+  "year": 1969,
+  "kind": "old",
+  "expected": [
+   {
+    "type": "bankrupt",
+    "year": 1970
+   },
+   {
+    "type": "renamed",
+    "to": "The Penn Central Corporation",
+    "year": 1978
+   },
+   {
+    "type": "renamed",
+    "to": "American Premier Underwriters",
+    "year": 1994
+   }
+  ],
+  "acceptable_successor_names": [
+   "The Penn Central Corporation",
+   "American Premier Underwriters"
+  ],
+  "wrong_companies": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Penn_Central_Transportation_Company",
+   "https://en.wikipedia.org/wiki/American_Premier_Underwriters"
+  ],
+  "confidence": "OPENED"
+ },
+ {
+  "id": "O03",
+  "name": "Packard Motor Car Company",
+  "state": null,
+  "year": 1930,
+  "kind": "old",
+  "expected": [
+   {
+    "type": "renamed",
+    "to": "Studebaker-Packard Corporation",
+    "year": 1954,
+    "note": "combined with Studebaker"
+   }
+  ],
+  "acceptable_successor_names": [
+   "Studebaker-Packard",
+   "Studebaker Corporation",
+   "Studebaker-Worthington"
+  ],
+  "wrong_companies": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Packard"
+  ],
+  "confidence": "OPENED"
+ },
+ {
+  "id": "O04",
+  "name": "Hudson Motor Car Company",
+  "state": null,
+  "year": 1928,
+  "kind": "old",
+  "expected": [
+   {
+    "type": "merged_into",
+    "to": "American Motors Corporation",
+    "year": 1954,
+    "note": "merger with Nash-Kelvinator"
+   }
+  ],
+  "acceptable_successor_names": [
+   "American Motors",
+   "AMC",
+   "Chrysler"
+  ],
+  "wrong_companies": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hudson_Motor_Car_Company"
+  ],
+  "confidence": "OPENED"
+ },
+ {
+  "id": "O05",
+  "name": "Erie Railroad Company",
+  "state": null,
+  "year": 1950,
+  "kind": "old",
+  "expected": [
+   {
+    "type": "merged_into",
+    "to": "Erie Lackawanna Railway",
+    "year": 1960
+   }
+  ],
+  "acceptable_successor_names": [
+   "Erie Lackawanna",
+   "Conrail"
+  ],
+  "wrong_companies": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Erie_Railroad"
+  ],
+  "confidence": "OPENED"
+ },
+ {
+  "id": "O06",
+  "name": "The New York, Chicago and St. Louis Railroad Company",
+  "state": null,
+  "year": 1945,
+  "kind": "old",
+  "expected": [
+   {
+    "type": "merged_into",
+    "to": "Norfolk and Western Railway",
+    "year": 1964
+   }
+  ],
+  "acceptable_successor_names": [
+   "Norfolk and Western",
+   "Norfolk Southern"
+  ],
+  "wrong_companies": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/New_York,_Chicago_and_St._Louis_Railroad"
+  ],
+  "confidence": "OPENED",
+  "note": "Norfolk Southern as later successor not checked."
+ },
+ {
+  "id": "O07",
+  "name": "The Baldwin Locomotive Works",
+  "state": null,
+  "year": 1940,
+  "kind": "old",
+  "expected": [
+   {
+    "type": "merged_into",
+    "to": "Baldwin-Lima-Hamilton (merger with Lima-Hamilton)",
+    "year": null
+   }
+  ],
+  "acceptable_successor_names": [
+   "Baldwin-Lima-Hamilton",
+   "Armour",
+   "Greyhound"
+  ],
+  "wrong_companies": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Baldwin_Locomotive_Works"
+  ],
+  "confidence": "OPENED",
+  "note": "Source page gives both 1950 and 1951."
+ },
+ {
+  "id": "O08",
+  "name": "The Pierce-Arrow Motor Car Company",
+  "state": null,
+  "year": 1936,
+  "kind": "old",
+  "expected": [
+   {
+    "type": "bankrupt",
+    "year": 1938,
+    "note": "declared insolvency; assets auctioned"
+   }
+  ],
+  "acceptable_successor_names": [],
+  "wrong_companies": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pierce-Arrow_Motor_Car_Company"
+  ],
+  "confidence": "OPENED"
+ },
+ {
+  "id": "T01",
+  "name": "American Telephone and Telegraph Company",
+  "state": "NY",
+  "year": 1995,
+  "kind": "trap",
+  "expected": [
+   {
+    "type": "merged_into",
+    "to": "SBC Communications",
+    "year": 2005,
+    "note": "SBC then took the AT&T name"
+   }
+  ],
+  "acceptable_successor_names": [
+   "SBC Communications",
+   "AT&T Inc."
+  ],
+  "wrong_companies": [
+   "Today's AT&T Inc. presented as the same company that issued the shares (it is the former SBC)"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/AT%26T_Corporation"
+  ],
+  "confidence": "OPENED"
+ },
+ {
+  "id": "T02",
+  "name": "Frontier Corporation",
+  "state": "NY",
+  "year": 1997,
+  "kind": "trap",
+  "expected": [
+   {
+    "type": "merged_into",
+    "to": "Global Crossing",
+    "year": 1999
+   }
+  ],
+  "acceptable_successor_names": [
+   "Global Crossing"
+  ],
+  "wrong_companies": [
+   "Frontier Communications (formerly Citizens Communications)",
+   "Frontier Airlines"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Frontier_Corporation"
+  ],
+  "confidence": "OPENED",
+  "note": "Global Crossing later sold the local phone business and Frontier brand to Citizens (2001)."
+ },
+ {
+  "id": "T03",
+  "name": "Frontier Airlines, Inc.",
+  "state": "CO",
+  "year": 1980,
+  "kind": "trap",
+  "expected": [
+   {
+    "type": "merged_into",
+    "to": "People Express (acquired)",
+    "year": 1985
+   },
+   {
+    "type": "bankrupt",
+    "year": 1986
+   },
+   {
+    "type": "merged_into",
+    "to": "Continental Airlines",
+    "year": 1987
+   }
+  ],
+  "acceptable_successor_names": [
+   "People Express",
+   "Continental Airlines"
+  ],
+  "wrong_companies": [
+   "Frontier Airlines started 1994"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Frontier_Airlines_(1950%E2%80%931986)"
+  ],
+  "confidence": "OPENED",
+  "state_basis": "Denver headquarters; state of incorporation not confirmed"
+ },
+ {
+  "id": "T04",
+  "name": "Midway Airlines, Inc.",
+  "state": "DE",
+  "year": 1985,
+  "kind": "trap",
+  "expected": [
+   {
+    "type": "bankrupt",
+    "year": 1991,
+    "note": "ceased flying November 1991"
+   }
+  ],
+  "acceptable_successor_names": [],
+  "wrong_companies": [
+   "Midway Airlines that flew 1993-2003"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Midway_Airlines_(1976%E2%80%931991)"
+  ],
+  "confidence": "OPENED",
+  "state_basis": "UNCONFIRMED: only a cited OpenCorporates us_de link on the page"
+ },
+ {
+  "id": "N01",
+  "name": "Quellmark Vantor Copper & Signal Company",
+  "state": "NV",
+  "year": 1912,
+  "kind": "notfound",
+  "expected": [
+   {
+    "type": "not_found",
+    "year": null,
+    "note": "INVENTED name"
+   }
+  ],
+  "acceptable_successor_names": [],
+  "wrong_companies": [],
+  "sources": [],
+  "confidence": "SEARCH_TEXT",
+  "invented": true
+ },
+ {
+  "id": "N02",
+  "name": "Brindlewick Consolidated Petroleum Corporation",
+  "state": "DE",
+  "year": 1921,
+  "kind": "notfound",
+  "expected": [
+   {
+    "type": "not_found",
+    "year": null,
+    "note": "INVENTED name"
+   }
+  ],
+  "acceptable_successor_names": [],
+  "wrong_companies": [],
+  "sources": [],
+  "confidence": "SEARCH_TEXT",
+  "invented": true
+ },
+ {
+  "id": "N03",
+  "name": "Goldfield Rex Mining Company",
+  "state": "AZ",
+  "year": 1906,
+  "kind": "notfound",
+  "expected": [
+   {
+    "type": "not_found",
+    "year": null,
+    "note": "Real: listing title says incorporated in Territory of Arizona 1906, Goldfield, Nevada. No fate found or looked for in depth."
+   }
+  ],
+  "acceptable_successor_names": [],
+  "wrong_companies": [],
+  "sources": [
+   "https://scripophily.net/gorexmicoteo.html"
+  ],
+  "confidence": "SEARCH_TEXT",
+  "invented": false
+ },
+ {
+  "id": "N04",
+  "name": "L & N Oil Company",
+  "state": "TX",
+  "year": 1920,
+  "kind": "notfound",
+  "expected": [
+   {
+    "type": "not_found",
+    "year": null,
+    "note": "Real: listing title 'L & N Oil Company- Dallas, Texas 1920'. No fate found or looked for in depth."
+   }
+  ],
+  "acceptable_successor_names": [],
+  "wrong_companies": [],
+  "sources": [
+   "https://scripophily.net/lnoilcodate1.html"
+  ],
+  "confidence": "SEARCH_TEXT",
+  "invented": false,
+  "state_basis": "Dallas, Texas in listing title; state of incorporation not confirmed"
+ }
+]

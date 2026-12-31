@@ -1,0 +1,81 @@
+{
+  "brand": "Paper Stock Finder",
+  "networks": [
+    {
+      "name": "paper_stock_finder",
+      "front_man": "paper_stock_guide",
+      "hocon": "./paper_stock_finder.network.json",
+      "description": "Tell me the company, state and year on the certificate, and I'll look up what happened to it.",
+      "tags": [
+        "agentified-website"
+      ],
+      "sample_queries": [
+        "What happened to the company on a Studebaker Corporation certificate from 1948?",
+        "My grandfather's paper says General Automation Inc, Delaware, 1997. Trace it and show it on the page.",
+        "I found a certificate from Hudson Motor Car Company, 1928. Who took over?",
+        "The company was called Radio Corporation of America. What should I do next?",
+        "How much is my old stock certificate worth?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://paper-stock-finder.pages.dev/api/v1",
+    "publisher_funded": true,
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [
+    "https://foxapis.com"
+  ],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Asks one partner, Counterparty Check, after the visitor agrees. Any site may call this one."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "paper_stock_finder",
+    "front_man": "paper_stock_guide",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#14213d"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "paper_stock_finder",
+        "front_man": "paper_stock_guide",
+        "aliases": [
+          "paper_stock_finder",
+          "paper_stock_guide"
+        ],
+        "url": "paper_stock_finder"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "trace_company",
+      "show_on_page",
+      "about_the_records"
+    ]
+  }
+}
